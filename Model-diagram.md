@@ -1,1 +1,1 @@
-Model diagram
+![Model_Diagram.drawio](https://github.com/ostbob/test-guru/blob/model_associations/Model_Diagram.png)
